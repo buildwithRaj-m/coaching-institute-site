@@ -1,6 +1,7 @@
 import './App.css'
 import InstituteIntro from './components/InstituteIntro';
 import CourseSection from './components/CourseSection';
+import ContactSection from './components/ContactSection';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -11,6 +12,7 @@ function App() {
       <p>Learn today. Lead tomorrow.</p>
       <InstituteIntro />
       <CourseSection />
+      <ContactSection />
     </main>
   )
 }
