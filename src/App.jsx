@@ -3,6 +3,7 @@ import InstituteIntro from './components/InstituteIntro';
 import CourseSection from './components/CourseSection';
 import ContactSection from './components/ContactSection';
 import ContentBox from './components/ContentBox';
+import EnrollmentButton from './components/EnrollmentButton';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -17,20 +18,31 @@ function App() {
     mode: "Online"
   };
 
+  function handleEnrollment() {
+    console.log("Enrollment button clicked!")
+  }
+
   return (
     <main className='practice-page'>
       <h1>{instituteName}</h1>
+
       <ContentBox>
         <p>Learn today. Lead tomorrow.</p>
         <p>Quality education for a brighter future.</p>
       </ContentBox>
+
       <InstituteIntro />
+
       <CourseSection
       courseCount={courseCount} 
       courses={courses}
       courseDetails={courseDetails}
       />
+
+      <EnrollmentButton onEnroll={handleEnrollment} />
+      
       <ContactSection />
+
     </main>
   )
 }
