@@ -5,6 +5,7 @@ import ContactSection from './components/ContactSection';
 import ContentBox from './components/ContentBox';
 import EnrollmentButton from './components/EnrollmentButton';
 import CourseCard from './components/CourseCard';
+import CourseSearch from './components/CourseSearch';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -33,6 +34,8 @@ function App() {
       </ContentBox>
 
       <InstituteIntro />
+
+      <CourseSearch />
 
       <CourseSection
       courseCount={courseCount} 
