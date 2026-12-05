@@ -4,6 +4,7 @@ import CourseSection from './components/CourseSection';
 import ContactSection from './components/ContactSection';
 import ContentBox from './components/ContentBox';
 import EnrollmentButton from './components/EnrollmentButton';
+import CourseCard from './components/CourseCard';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -39,8 +40,13 @@ function App() {
       courseDetails={courseDetails}
       />
 
+      <CourseCard 
+      courseName="React Development"
+      duration="3 Months"
+      />
+
       <EnrollmentButton onEnroll={handleEnrollment} />
-      
+
       <ContactSection />
 
     </main>
