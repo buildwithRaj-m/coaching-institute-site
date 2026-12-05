@@ -1,4 +1,4 @@
-function CourseSection() {
+function CourseSection({ courseCount}) {
   return (
     <section>
       <h2>Our Courses</h2>
@@ -8,7 +8,7 @@ function CourseSection() {
         <li>English</li>
       </ul>
 
-      <p>Courses available: 3.</p>
+      <p>Courses available: {courseCount}.</p>
     </section>
   )
 }
