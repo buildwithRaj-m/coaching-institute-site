@@ -1,7 +1,8 @@
 function CourseSection({ 
   title = "Our Courses",
   courseCount,
-  courses 
+  courses,
+  courseDetails
 }) {
   return (
     <section>
@@ -14,6 +15,11 @@ function CourseSection({
       </ul>
 
       <p>Courses available: {courseCount}.</p>
+
+      <h3>Course Details</h3>
+      <p>Level: {courseDetails.level}</p>
+      <p>Duration: {courseDetails.duration}</p>
+      <p>Mode: {courseDetails.mode}</p>
     </section>
   )
 }

@@ -10,6 +10,12 @@ function App() {
 
   const courseCount = courses.length;
 
+  const courseDetails = {
+    level: "Beginner",
+    duration: "6 months",
+    mode: "Online"
+  };
+
   return (
     <main className='practice-page'>
       <h1>{instituteName}</h1>
@@ -18,6 +24,7 @@ function App() {
       <CourseSection
       courseCount={courseCount} 
       courses={courses}
+      courseDetails={courseDetails}
       />
       <ContactSection />
     </main>
