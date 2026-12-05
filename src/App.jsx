@@ -2,6 +2,7 @@ import './App.css'
 import InstituteIntro from './components/InstituteIntro';
 import CourseSection from './components/CourseSection';
 import ContactSection from './components/ContactSection';
+import ContentBox from './components/ContentBox';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -19,7 +20,10 @@ function App() {
   return (
     <main className='practice-page'>
       <h1>{instituteName}</h1>
-      <p>Learn today. Lead tomorrow.</p>
+      <ContentBox>
+        <p>Learn today. Lead tomorrow.</p>
+        <p>Quality education for a brighter future.</p>
+      </ContentBox>
       <InstituteIntro />
       <CourseSection
       courseCount={courseCount} 
