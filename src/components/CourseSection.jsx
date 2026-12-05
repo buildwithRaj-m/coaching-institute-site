@@ -1,11 +1,16 @@
-function CourseSection({ courseCount}) {
+function CourseSection({ 
+  title = "Our Courses",
+  courseCount,
+  courses 
+}) {
   return (
     <section>
-      <h2>Our Courses</h2>
+      <h2>{title}</h2>
+
       <ul>
-        <li>Mathematics</li>
-        <li>Science</li>
-        <li>English</li>
+        {courses.map((course) => {
+          return <li key={course}>{course}</li>
+        })}
       </ul>
 
       <p>Courses available: {courseCount}.</p>
