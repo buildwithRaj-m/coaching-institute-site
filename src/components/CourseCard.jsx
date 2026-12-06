@@ -3,8 +3,9 @@ function CourseCard({
   duration,
   level= "Beginner"
 }) {
-  function handleCardClick() {
-    console.log("Course card clicked");
+  function handleCardClick(event) {
+    console.log("Event target:", event.target.tagName);
+    console.log("Current target:", event.currentTarget.tagName);
   }
 
   function handleEnrollClick(event) {
