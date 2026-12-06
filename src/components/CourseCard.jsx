@@ -19,12 +19,22 @@ function CourseCard({
   function handleViewCourse(event, courseName) {
     event.stopPropagation();
     console.log("Selected course:", courseName);
-    
   }
+
+  function handleMouseEnter() {
+    console.log("Mouse entered course card!");
+  }
+
+  function handleMouseLeave() {
+    console.log("Mouse left course card!");
+  }
+
   return(
     <article
     onClickCapture={handleCardCapture}
     onClick={handleCardClick} 
+    onMouseEnter={handleMouseEnter}
+    onMouseLeave={handleMouseLeave}
     className="course-card"
     >
       <h3>Course: {courseName}</h3>
