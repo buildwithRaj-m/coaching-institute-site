@@ -9,12 +9,22 @@ function CourseSearch() {
     }
   }
 
+  function handleFocus() {
+    console.log("Search input focused!");
+  }
+
+  function handleBlur() {
+    console.log("Search input lost focus");
+  }
+
   return (
     <div>
       <input 
         type="text"
         onChange={handleSearch}
         onKeyDown={handleKeyDown}
+        onFocus={handleFocus}
+        onBlur={handleBlur}
         placeholder="Search courses..."
       />
     </div>
