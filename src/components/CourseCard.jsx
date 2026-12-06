@@ -11,8 +11,17 @@ function CourseCard({
     event.stopPropagation();
     console.log("Enroll button clicked!");
   }
+
+  function handleCardCapture() {
+    console.log("Course card capture");
+    
+  }
   return(
-    <article onClick={handleCardClick} className="course-card">
+    <article
+    onClickCapture={handleCardCapture}
+    onClick={handleCardClick} 
+    className="course-card"
+    >
       <h3>Course: {courseName}</h3>
       <p>Level: {level}</p>
       <p>Duration: {duration}</p>
