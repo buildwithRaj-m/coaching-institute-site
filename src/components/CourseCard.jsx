@@ -14,6 +14,11 @@ function CourseCard({
 
   function handleCardCapture() {
     console.log("Course card capture");
+  }
+
+  function handleViewCourse(event, courseName) {
+    event.stopPropagation();
+    console.log("Selected course:", courseName);
     
   }
   return(
@@ -26,6 +31,13 @@ function CourseCard({
       <p>Level: {level}</p>
       <p>Duration: {duration}</p>
       <button type="button" onClick={handleEnrollClick}>Enroll in course</button>
+
+      <button
+      type="button"
+      onClick={(event) => handleViewCourse(event, courseName)}
+      >
+        View Course
+      </button>
     </article>
   )
 }
