@@ -17,21 +17,57 @@ function InquiryForm() {
       `);
   }
 
+  function handleCourseChange(event) {
+    console.log("Selected course:", event.target.value);
+  }
+
+  function handleFocus(event) {
+    console.log(event.target.name, "focused");
+  }
+
+  function handleBlur(event) {
+    console.log(event.target.name, "lost focus");
+  }
+
   return(
     <section>
       <h2>Course Inquiry Form</h2>
     
     <form onSubmit={handleSubmit}>
-      
-      <input type="text" name="studentName" placeholder="Enter your name..." />
+      <label htmlFor="studentName">Enter name:</label>
+      <input 
+      type="text" 
+      id="studentName" 
+      name="studentName" 
+      placeholder="Enter your name..." 
+      onFocus={handleFocus}
+      onBlur={handleBlur}
+      required
+      />
 
-      <input type="email" name="email" placeholder="Enter your email..." />
+      <label htmlFor="studentEmail">Enter email:</label>
+      <input 
+      type="email" 
+      id="studentEmail" 
+      name="email" 
+      placeholder="Enter your email..." 
+      required
+      onFocus={handleFocus}
+      onBlur={handleBlur}
+      />
 
       <label htmlFor="course">Choose a course:</label>
-      <select id="course" name="course">
-        <option>Mathematics</option>
-        <option>Science</option>
-        <option>English</option>
+      <select 
+      id="course" 
+      name="course"
+      defaultValue=""
+      required 
+      onChange={handleCourseChange}
+      >
+        <option value="" disabled>Select a course</option>
+        <option value="Mathematics">Mathematics</option>
+        <option value="Science">Science</option>
+        <option value="English">English</option>
       </select>
 
       <button type="submit">Submit Inquiry</button>
