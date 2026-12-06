@@ -3,22 +3,12 @@ function CourseCard({
   duration,
   level= "Beginner"
 }) {
-  function handleCardClick(event) {
-    console.log("Event target:", event.target.tagName);
-    console.log("Current target:", event.currentTarget.tagName);
-  }
 
-  function handleEnrollClick(event) {
-    event.stopPropagation();
+  function handleEnrollClick() {
     console.log("Enroll button clicked!");
   }
 
-  function handleCardCapture() {
-    console.log("Course card capture");
-  }
-
-  function handleViewCourse(event, courseName) {
-    event.stopPropagation();
+  function handleViewCourse(courseName) {
     console.log("Selected course:", courseName);
   }
 
@@ -32,8 +22,6 @@ function CourseCard({
 
   return(
     <article
-    onClickCapture={handleCardCapture}
-    onClick={handleCardClick} 
     onMouseEnter={handleMouseEnter}
     onMouseLeave={handleMouseLeave}
     className="course-card"
@@ -45,7 +33,7 @@ function CourseCard({
 
       <button
       type="button"
-      onClick={(event) => handleViewCourse(event, courseName)}
+      onClick={() => handleViewCourse(courseName)}
       >
         View Course
       </button>
