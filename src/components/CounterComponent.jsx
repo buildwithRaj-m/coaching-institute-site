@@ -12,6 +12,12 @@ function StateCounter() {
     setCount(prevCount => prevCount - 1);
   }
 
+  function handleIncreaseThree() {
+    setCount(prevCount => prevCount + 1)
+    setCount(prevCount => prevCount + 1)
+    setCount(prevCount => prevCount + 1)
+  }
+
   function handleReset() {
     setCount(0);
   }
@@ -32,6 +38,13 @@ function StateCounter() {
       onClick={handleSubtract}
       >
         Decrease -1
+      </button>
+
+      <button
+      type="button"
+      onClick={handleIncreaseThree}
+      >
+        Increase +3
       </button>
 
       <button 
