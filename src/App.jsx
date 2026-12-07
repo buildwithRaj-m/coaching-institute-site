@@ -7,6 +7,8 @@ import EnrollmentButton from './components/EnrollmentButton';
 import CourseCard from './components/CourseCard';
 import CourseSearch from './components/CourseSearch';
 import InquiryForm from './components/InquiryForm';
+import EventPropagationDemo from './components/EventPropagationDemo';
+import StateCounter from './components/CounterComponent';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -39,6 +41,10 @@ function App() {
       <CourseSearch />
 
       <InquiryForm />
+
+      <EventPropagationDemo />
+
+      <StateCounter />
 
       <CourseSection
       courseCount={courseCount} 
