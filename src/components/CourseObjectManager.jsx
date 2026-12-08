@@ -20,6 +20,16 @@ function CourseObjectManager() {
     }
   ]);
 
+  const totalCourses = courses.length;
+
+  const advancedCourses = courses.filter(
+    course => course.level === "Advanced"
+  ).length;
+
+  const beginnerCourses = courses.filter(
+    course => course.level === "Beginner"
+  ).length;
+
   function handleUpgradeCourse(courseId) {
     setCourses(prevCourses => (
       prevCourses.map(course => (
@@ -52,6 +62,9 @@ function CourseObjectManager() {
 
   return(                          //here id is unique so key={course.id} not course
     <section>
+      <h2>Total Courses: {totalCourses}</h2>
+      <h2>Advanced Courses: {advancedCourses}</h2>
+      <h2>Beginner Courses: {beginnerCourses}</h2>
       {courses.map(course => (
         <article key={course.id}>                         
           <h2>Subject: {course.name}</h2>
