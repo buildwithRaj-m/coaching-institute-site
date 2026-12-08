@@ -10,6 +10,7 @@ import InquiryForm from './components/InquiryForm';
 import EventPropagationDemo from './components/EventPropagationDemo';
 import StateCounter from './components/CounterComponent';
 import StudentProfile from './components/StudentProfile';
+import CourseListManager from './components/CourseListManager';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -48,6 +49,8 @@ function App() {
       <StateCounter />
 
       <StudentProfile />
+
+      <CourseListManager />
 
       <CourseSection
       courseCount={courseCount} 
