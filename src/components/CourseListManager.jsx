@@ -24,6 +24,16 @@ function CourseListManager() {
     );
   }
 
+  function handleUpdateCourse() {
+    setCourses(prevCourses => (
+      prevCourses.map(course => (
+        course === "Mathematics"
+        ? "Advanced Mathematics"
+        : course
+      ))
+    ))
+  }
+
 
   return (
     <section>
@@ -43,6 +53,7 @@ function CourseListManager() {
       </ul>
 
       <button type="button" onClick={() => handleAddCourse("Biology")}>Add course</button>
+      <button type="button" onClick={handleUpdateCourse}>Update Mathematics</button>
     </section>
   )
 }
