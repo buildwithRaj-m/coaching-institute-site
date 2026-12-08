@@ -11,6 +11,7 @@ import EventPropagationDemo from './components/EventPropagationDemo';
 import StateCounter from './components/CounterComponent';
 import StudentProfile from './components/StudentProfile';
 import CourseListManager from './components/CourseListManager';
+import CourseObjectManager from './components/CourseObjectManager';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -51,6 +52,8 @@ function App() {
       <StudentProfile />
 
       <CourseListManager />
+
+      <CourseObjectManager />
 
       <CourseSection
       courseCount={courseCount} 
