@@ -30,6 +30,26 @@ function CourseObjectManager() {
     ))
   }
 
+  function handleAddCourse() {
+    const newCourse = {
+      id: crypto.randomUUID(),
+      name: "Biology",
+      level: "Beginner"
+    };
+
+    setCourses(prevCourses => [
+      ...prevCourses,
+      newCourse
+    ]
+    )
+  }
+
+  function handleRemoveCourse(courseId) {
+    setCourses(prevCourses =>
+      prevCourses.filter(course => course.id !== courseId)
+    )
+  }
+
   return(                          //here id is unique so key={course.id} not course
     <section>
       {courses.map(course => (
@@ -41,8 +61,18 @@ function CourseObjectManager() {
           onClick={() => handleUpgradeCourse(course.id)}>
             Upgrade Course
           </button>
+          <button
+          type="button"
+          onClick={() => handleRemoveCourse(course.id)}>
+            Remove
+          </button>
         </article>
       ))}
+      <button
+      type="button"
+      onClick={handleAddCourse}>
+        Add Biology
+      </button>
     </section>
   )
 }
