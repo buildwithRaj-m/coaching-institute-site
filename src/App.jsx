@@ -12,6 +12,10 @@ import StateCounter from './components/CounterComponent';
 import StudentProfile from './components/StudentProfile';
 import CourseListManager from './components/CourseListManager';
 import CourseObjectManager from './components/CourseObjectManager';
+import EffectIntervalTimer from './components/EffectIntervalTimer';
+import WelcomeMessage from './components/EffectTimeoutMessage';
+import EffectKeyboardListener from './components/EffectKeyboardListener';
+import EffectDependencyDemo from './components/EffectDependencyDemo';
 
 function App() {
   const instituteName = "Bright Future Coaching";
@@ -34,6 +38,10 @@ function App() {
     <main className='practice-page'>
       <h1>{instituteName}</h1>
 
+      <WelcomeMessage />
+
+      <EffectKeyboardListener />
+
       <ContentBox>
         <p>Learn today. Lead tomorrow.</p>
         <p>Quality education for a brighter future.</p>
@@ -54,6 +62,10 @@ function App() {
       <CourseListManager />
 
       <CourseObjectManager />
+
+      <EffectIntervalTimer />
+
+      <EffectDependencyDemo />
 
       <CourseSection
       courseCount={courseCount} 
