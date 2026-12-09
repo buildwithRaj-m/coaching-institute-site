@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 function CourseObjectManager() {
 
@@ -19,6 +19,17 @@ function CourseObjectManager() {
       level: "Intermediate"
     }
   ]);
+
+  useEffect(() => {
+    const previousTitle = document.title;
+
+    document.title = `Courses: ${courses.length}`;
+
+    return () => {
+      document.title = previousTitle;
+    };
+
+  }, [courses.length]);
 
   const totalCourses = courses.length;
 
