@@ -1,0 +1,39 @@
+function HeroSection() {
+  return (
+    <section id="home" aria-labelledby="hero-heading">
+
+      <div className="hero-content">
+
+        <h1 id="hero-heading">
+          Prepare Today. Lead Tomorrow.
+        </h1>
+
+        <p>
+          Expert guidance and structured preparation
+          for competitive examinations.
+        </p>
+
+        <p>
+          Build your foundation, strengthen your concepts
+          and prepare confidently for your future.
+        </p>
+
+        <div className="hero-actions">
+          
+          <a href="#courses">
+            Explore JEE Courses
+          </a>
+
+          <a href="#contact">
+            Talk to a Councellor
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+  );
+}
+
+export default HeroSection;
