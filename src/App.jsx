@@ -6,6 +6,7 @@ import AboutSection from './components/AboutSection';
 import WhyChooseUsSection from './components/WhyChooseUsSection';
 import TestimonialsSection from './components/TestimonialsSection';
 import InstituteContactSection from './components/InstituteContactSection';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -20,6 +21,8 @@ function App() {
       <WhyChooseUsSection />
       <InstituteContactSection />
     </main>
+
+    <Footer />
     </>
   );
 }
