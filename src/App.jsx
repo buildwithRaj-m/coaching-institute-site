@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import CoursesSection from './components/CoursesSection';
 import AboutSection from './components/AboutSection';
 import WhyChooseUsSection from './components/WhyChooseUsSection';
+import TestimonialsSection from './components/TestimonialsSection';
 
 function App() {
   return (
@@ -13,6 +14,7 @@ function App() {
     <main>
       <HeroSection />
       <CoursesSection />
+      <TestimonialsSection />
       <AboutSection />
       <WhyChooseUsSection />
     </main>
