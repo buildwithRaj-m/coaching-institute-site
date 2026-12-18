@@ -1,6 +1,7 @@
 import { useState } from "react";
 import courses from "../data/courses.js"
 import CategorySelector from "./CategorySelector";
+import CourseCard from './CourseCard.jsx'
 
 function CoursesSection() {
   const categories = [
@@ -37,10 +38,10 @@ function CoursesSection() {
       <div className="course-list">
 
         {filteredCourses.map((course) => (
-          <article key={course.id}>
-            <h3>{course.title}</h3>
-            <p>{course.description}</p>
-          </article>
+          <CourseCard
+          key={course.id}
+          course={course}
+          />
         ))}
 
       </div>

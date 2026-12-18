@@ -1,42 +1,31 @@
-function CourseCard({
-  courseName,
-  duration,
-  level= "Beginner"
-}) {
+function CourseCard({ course }) {
+  return (
+    <article className="course-card">
 
-  function handleEnrollClick() {
-    console.log("Enroll button clicked!");
-  }
+      <p className="course-card__category">
+        {course.category}
+      </p>
 
-  function handleViewCourse(courseName) {
-    console.log("Selected course:", courseName);
-  }
+      <h3>
+        {course.title}
+      </h3>
 
-  function handleMouseEnter() {
-    console.log("Mouse entered course card!");
-  }
+      <p>
+        {course.description}
+      </p>
 
-  function handleMouseLeave() {
-    console.log("Mouse left course card!");
-  }
+      <p>
+        Target: {course.target}
+      </p>
 
-  return(
-    <article
-    onMouseEnter={handleMouseEnter}
-    onMouseLeave={handleMouseLeave}
-    className="course-card"
-    >
-      <h3>Course: {courseName}</h3>
-      <p>Level: {level}</p>
-      <p>Duration: {duration}</p>
-      <button type="button" onClick={handleEnrollClick}>Enroll in course</button>
+      <p>
+        Duration: {course.duration}
+      </p>
 
-      <button
-      type="button"
-      onClick={() => handleViewCourse(courseName)}
-      >
-        View Course
-      </button>
+      <a href="#contact">
+        Enquire About This Course
+      </a>
+
     </article>
   )
 }
