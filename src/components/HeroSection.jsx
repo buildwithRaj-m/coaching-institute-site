@@ -25,7 +25,7 @@ function HeroSection() {
           </a>
 
           <a href="#contact">
-            Talk to a Councellor
+            Talk to a Counsellor
           </a>
 
         </div>
