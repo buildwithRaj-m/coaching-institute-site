@@ -1,0 +1,35 @@
+/* =================================
+   1. GLOBAL BOX-SIZING RESET
+================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* =================================
+   2. DOCUMENT DEFAULTS
+================================= */
+
+body {
+  margin: 0;
+}
+
+/* =================================
+   3. GLOBAL DESIGN VARIABLES
+================================= */
+
+:root {
+  /* Container dimensions */
+  --container-max: 75rem;
+  --page-gutter: 1.5rem;
+
+  /* Spacing scale */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+}

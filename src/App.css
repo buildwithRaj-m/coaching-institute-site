@@ -1,0 +1,21 @@
+/* =================================
+   1. REUSABLE LAYOUT
+================================= */
+
+.container {
+  width: calc(
+    100% - var(--page-gutter) - var(--page-gutter)
+  );
+
+  max-width: var(--container-max);
+
+  margin-inline: auto;
+}
+
+/* =================================
+   2. SECTION SPACING
+================================= */
+
+.page-section {
+  padding-block: var(--space-6);
+}

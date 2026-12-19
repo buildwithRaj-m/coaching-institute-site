@@ -1,6 +1,12 @@
 function AboutSection() {
   return (
-    <section id="about" aria-labelledby="about-heading">
+    <section 
+    id="about"
+    className="page-section"
+    aria-labelledby="about-heading"
+    >
+
+      <div className="container">
 
       <h2 id="about-heading">
         About Bright Future Coaching
@@ -26,6 +32,8 @@ function AboutSection() {
         <li>Regular practice and assessment.</li>
         <li>Guidance and doubt-support opportunities.</li>
       </ul>
+
+      </div>
 
     </section>
   );

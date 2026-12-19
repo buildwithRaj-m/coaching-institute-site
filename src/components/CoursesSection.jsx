@@ -19,7 +19,13 @@ function CoursesSection() {
   : courses.filter((course) => course.category === selectedCategory);
 
   return (
-    <section id="courses" aria-labelledby="courses-heading">
+    <section 
+    id="courses" 
+    className="page-section"
+    aria-labelledby="courses-heading"
+    >
+
+      <div className="container">
 
       <h2 id="courses-heading">
         Explore Our Courses
@@ -43,6 +49,8 @@ function CoursesSection() {
           course={course}
           />
         ))}
+
+      </div>
 
       </div>
 

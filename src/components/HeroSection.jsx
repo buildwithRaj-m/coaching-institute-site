@@ -1,8 +1,12 @@
 function HeroSection() {
   return (
-    <section id="home" aria-labelledby="hero-heading">
+    <section 
+    id="home" 
+    className="page-section"
+    aria-labelledby="hero-heading"
+    >
 
-      <div className="hero-content">
+      <div className="hero-content container">
 
         <h1 id="hero-heading">
           Prepare Today. Lead Tomorrow.
