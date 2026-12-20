@@ -48,7 +48,9 @@ function Navbar() {
           </select>
         </div>
 
-        <a href="#contact">
+        <a 
+        className="button button--primary"
+        href="#contact">
           Enquire Now
         </a>
 

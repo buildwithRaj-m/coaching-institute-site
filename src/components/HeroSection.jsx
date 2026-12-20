@@ -2,7 +2,7 @@ function HeroSection() {
   return (
     <section 
     id="home" 
-    className="page-section"
+    className="page-section hero-section"
     aria-labelledby="hero-heading"
     >
 
@@ -24,11 +24,15 @@ function HeroSection() {
 
         <div className="hero-actions">
           
-          <a href="#courses">
+          <a 
+          className="button button--primary"
+          href="#courses">
             Explore JEE Courses
           </a>
 
-          <a href="#contact">
+          <a 
+          className="button button--secondary"
+          href="#contact">
             Talk to a Counsellor
           </a>
 
