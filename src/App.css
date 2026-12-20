@@ -19,3 +19,63 @@
 .page-section {
   padding-block: var(--space-6);
 }
+
+/* =================================
+   3. HERO TYPOGRAPHY
+================================= */
+
+.hero-content h1 {
+  max-width: 14ch;
+}
+
+.hero-content p {
+  max-width: 42rem;
+  color: var(--color-muted);
+}
+
+/* =================================
+   4. NAVBAR FLEXBOX LAYOUT
+================================= */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Navigation links */
+
+.site-header__nav-list {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navbar action group */
+
+.site-header__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.site-header__actions > div {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+/* =================================
+   5. HERO ACTION FLEXBOX LAYOUT
+================================= */
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
