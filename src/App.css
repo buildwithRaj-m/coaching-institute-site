@@ -141,9 +141,7 @@
 
 .course-list {
   display: grid;
-
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -295,7 +293,7 @@
 
 .testimonials-list {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -399,7 +397,7 @@
 
 .reasons-list {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -447,7 +445,7 @@
 
 .contact-details {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -621,4 +619,282 @@
 .course-category-selector button:focus-visible {
   outline: 3px solid var(--color-accent);
   outline-offset: 3px;
+}
+
+
+/* =================================
+   16. RESPONSIVE NAVBAR
+================================= */
+
+/* MOBILE AND TABLET NAVIGATION */
+
+.site-header {
+  flex-wrap: wrap;
+}
+
+/* Mobile Menu Button */
+
+.site-header__menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 2.75rem;
+  height: 2.75rem;
+
+  padding: 0.5rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+
+  background-color: var(--color-background);
+  color: var(--color-primary);
+
+  cursor: pointer;
+}
+
+/* Hamburger Icon */
+
+.site-header__menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.site-header__menu-icon span {
+  display: block;
+
+  width: 1.25rem;
+  height: 2px;
+
+  border-radius: 2px;
+  background-color: var(--color-primary);
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+/* Transform Hamburger into Close Icon */
+
+.site-header__menu-icon--open span:first-child {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.site-header__menu-icon--open span:nth-child(2) {
+  opacity: 0;
+}
+
+.site-header__menu-icon--open span:last-child {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+/* Navigation Panel — Closed by Default */
+
+.site-header__menu-panel {
+  display: none;
+
+  flex-basis: 100%;
+  width: 100%;
+}
+
+/* Navigation Panel — Open */
+
+.site-header__menu-panel--open {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+
+  padding-block: var(--space-2);
+}
+
+/* Mobile Navigation Links */
+
+.site-header__menu-panel nav {
+  width: 100%;
+}
+
+.site-header__nav-list {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-1);
+}
+
+.site-header nav a {
+  display: block;
+  padding-block: var(--space-1);
+}
+
+/* Mobile Actions */
+
+.site-header__actions {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-2);
+}
+
+.site-header__actions > div {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.site-header__actions select {
+  width: 100%;
+  max-width: 12rem;
+}
+
+.site-header__actions > .button {
+  align-self: flex-start;
+}
+
+/* DESKTOP NAVIGATION */
+
+@media (min-width: 64rem) {
+
+  .site-header {
+    flex-wrap: nowrap;
+  }
+
+  /* Hide Mobile Menu Button */
+
+  .site-header__menu-toggle {
+    display: none;
+  }
+
+  /* Restore Horizontal Navigation Panel */
+
+  .site-header__menu-panel {
+    display: flex;
+    flex: 1;
+
+    flex-basis: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: var(--space-4);
+    width: auto;
+    padding-block: 0;
+  }
+
+  .site-header__menu-panel nav {
+    flex: 1;
+    width: auto;
+  }
+
+  .site-header__nav-list {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-4);
+  }
+
+  .site-header nav a {
+    padding-block: 0;
+  }
+
+  /* Restore Desktop Actions */
+
+  .site-header__actions {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-3);
+  }
+
+  .site-header__actions > div {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .site-header__actions select {
+    width: auto;
+  }
+}
+.site-header__menu-toggle:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+/* =================================
+   17. RESPONSIVE CARD GRIDS
+================================= */
+
+/* Allow grid cards to shrink correctly */
+
+.course-card,
+.testimonial-card,
+.reasons-list article,
+.contact-details article {
+  min-width: 0;
+}
+
+/* TABLET */
+
+@media (min-width: 48rem) {
+
+  .course-list,
+  .testimonials-list,
+  .reasons-list,
+  .contact-details {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* DESKTOP */
+
+@media (min-width: 64rem) {
+
+  .course-list,
+  .testimonials-list,
+  .contact-details {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+}
+
+/* =================================
+   18. RESPONSIVE FOOTER
+================================= */
+
+/* MOBILE AND TABLET FOOTER */
+
+.footer-main {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+/* Footer Navigation */
+
+.footer-main > nav {
+  width: 100%;
+}
+
+.footer-nav-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2) var(--space-3);
+}
+
+/* DESKTOP FOOTER */
+
+@media (min-width: 64rem) {
+
+  .footer-main {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-5);
+  }
+
+  .footer-main > nav {
+    width: auto;
+  }
+
+  .footer-nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2) var(--space-4);
+  }
+
 }
