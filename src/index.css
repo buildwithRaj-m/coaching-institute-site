@@ -24,6 +24,22 @@ body {
 }
 
 /* =================================
+   SMOOTH SECTION NAVIGATION
+================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* =================================
    3. GLOBAL DESIGN VARIABLES
 ================================= */
 

@@ -1,3 +1,7 @@
+const institutePhoneNumber = "";
+const instituteWhatsAppNumber = "";
+const instituteEmailAddress = "";
+
 function InstituteContactSection() {
   return (
     <section 
@@ -21,19 +25,45 @@ function InstituteContactSection() {
 
         <article>
           <h3>Call Us</h3>
-          <p>[Institute phone number]</p>
+          <p>
+            {institutePhoneNumber ? (
+              <a href={`tel:${institutePhoneNumber}`}>
+                {institutePhoneNumber}
+              </a>
+            ) : (
+              "[Institute phone number -- add real client details]"
+            )}
+          </p>
           <p>For admission-related enquiries.</p>
         </article>
 
         <article>
           <h3>WhatsApp</h3>
-          <p>[Institute WhatsApp number]</p>
+          <p>
+            {instituteWhatsAppNumber ? (
+              <a
+              href={`https://wa.me/${instituteWhatsAppNumber}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              >
+                {instituteWhatsAppNumber}
+              </a>
+            ) : (
+              "[Institute WhatsApp number - add real client details]"
+            )}
+          </p>
           <p>For basic course information.</p>
         </article>
 
         <article>
           <h3>Email Us</h3>
-          <p>[Institute email address]</p>
+          <p>{instituteEmailAddress ? (
+            <a href={`mailto:${instituteEmailAddress}`}>
+              {instituteEmailAddress}
+            </a>
+          ) : (
+            "[Institute email address - add real client details]"
+          )}</p>
           <p>For general questions and enquiries.</p>
         </article>
 

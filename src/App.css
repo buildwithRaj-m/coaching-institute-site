@@ -463,6 +463,23 @@
   border-radius: 0.75rem;
 }
 
+/* Contact Links */
+
+.contact-details a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.contact-details a:hover {
+  color: #102D4C;
+}
+
+.contact-details a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
 .contact-details h3,
 .contact-details p {
   margin: 0;
