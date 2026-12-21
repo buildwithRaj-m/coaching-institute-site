@@ -2,8 +2,11 @@ function InstituteContactSection() {
   return (
     <section 
     id="contact"
+    className="page-section contact-section"
     aria-labelledby="contact-heading"
     >
+
+      <div className="container">
 
       <h2 id="contact-heading">
         Get in Touch With Us
@@ -33,6 +36,8 @@ function InstituteContactSection() {
           <p>[Institute email address]</p>
           <p>For general questions and enquiries.</p>
         </article>
+
+      </div>
 
       </div>
 

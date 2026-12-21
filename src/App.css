@@ -179,6 +179,28 @@
 .course-card > a {
   margin-top: auto;
   align-self: flex-start;
+
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+
+  text-decoration: none;
+
+  transition: color 0.2s ease;
+}
+
+/* Hover */
+
+.course-card > a:hover {
+  color: #102D4C;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Keyboard Focus */
+
+.course-card > a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
 }
 
 /* =================================
@@ -247,4 +269,356 @@
 
 .hero-section {
   background-color: var(--color-surface);
+}
+
+/* =================================
+   10. TESTIMONIAL SECTION
+================================= */
+
+.testimonials-section {
+  background-color: var(--color-surface);
+}
+
+.testimonials-section h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+}
+
+.testimonials-section > .container > p {
+  max-width: 42rem;
+  margin-top: 0;
+  margin-bottom: var(--space-4);
+  color: var(--color-muted);
+}
+
+/* Testimonials-list */
+
+.testimonials-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+/* Student Information */
+
+.testimonial-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.testimonial-card figcaption strong {
+  color: var(--color-primary);
+}
+
+.testimonial-card figcaption span {
+  color: var(--color-muted);
+  font-size: 0.875rem;
+}
+
+/* Individual Testimonial Cards */
+
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+
+  margin: 0;
+  padding: var(--space-4);
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+
+  background-color: var(--color-background);
+}
+
+/* Testimonial Quote */
+
+.testimonial-card blockquote {
+  margin: 0;
+}
+
+.testimonial-card blockquote p {
+  margin: 0;
+}
+
+/* =================================
+   11. ABOUT SECTION
+================================= */
+
+.about-section {
+  background-color: var(--color-background);
+}
+
+.about-section h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-3);
+}
+
+.about-section p {
+  max-width: 54rem;
+  margin-top: 0;
+  margin-bottom: var(--space-3);
+}
+
+.about-section h3 {
+  margin-bottom: var(--space-2);
+}
+
+.about-section ul {
+  padding-left: var(--space-4);
+  color: var(--color-text);
+  line-height: var(--line-height-body);
+}
+
+.about-section li {
+  margin-bottom: var(--space-1);
+}
+
+/* =================================
+   12. WHY CHOOSE US SECTION
+================================= */
+
+.why-choose-us-section {
+  background-color: var(--color-surface);
+}
+
+.why-choose-us-section h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+}
+
+.why-choose-us-section > .container > p {
+  max-width: 42rem;
+  margin-top: 0;
+  margin-bottom: var(--space-4);
+  color: var(--color-muted);
+}
+
+/* Feature Grid */
+
+.reasons-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+/* Feature Cards */
+
+.reasons-list article {
+  padding: var(--space-4);
+
+  background-color: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.reasons-list h3 {
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+}
+
+.reasons-list p {
+  margin: 0;
+  color: var(--color-muted);
+}
+
+/* =================================
+   13. CONTACT SECTION
+================================= */
+
+.contact-section {
+  background-color: var(--color-background);
+}
+
+.contact-section h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-2);
+}
+
+.contact-section > .container > p {
+  max-width: 42rem;
+  margin-top: 0;
+  margin-bottom: var(--space-4);
+  color: var(--color-muted);
+}
+
+/* Contact Grid */
+
+.contact-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+}
+
+/* Contact Cards */
+
+.contact-details article {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+
+  padding: var(--space-4);
+
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 0.75rem;
+}
+
+.contact-details h3,
+.contact-details p {
+  margin: 0;
+}
+
+.contact-details h3 {
+  color: var(--color-primary);
+}
+
+.contact-details p:first-of-type {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-semibold);
+}
+
+.contact-details p:last-of-type {
+  color: var(--color-muted);
+}
+
+/* =================================
+   14. FOOTER
+================================= */
+
+.site-footer {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+.footer-container {
+  padding-block: var(--space-5) var(--space-3);
+}
+
+/* Footer Main Layout */
+
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  gap: var(--space-5);
+  padding-bottom: var(--space-5);
+}
+
+/* Footer Brand */
+
+.footer-brand {
+  max-width: 26rem;
+}
+
+.footer-brand a {
+  color: #FFFFFF;
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-bold);
+  text-decoration: none;
+}
+
+.footer-brand p {
+  color: #DCE3EA;
+  font-size: 0.9375rem;
+  margin-bottom: 0;
+}
+
+/* Footer Navigation */
+
+.footer-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.footer-nav-list a {
+  color: #DCE3EA;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer-nav-list a:hover {
+  color: #FFFFFF;
+}
+
+/* Footer Copyright */
+
+.footer-copyright {
+  border-top: 1px solid #64748B;
+  padding-top: var(--space-3);
+  margin: 0;
+
+  color: #DCE3EA;
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+/* =================================
+   15. COURSE CATEGORY FILTERS
+================================= */
+
+.course-category-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+
+  margin-bottom: var(--space-3);
+}
+
+.course-category-selector button {
+  padding: 0.6rem 1rem;
+
+  border: 1px solid var(--color-border);
+  border-radius: 0.5rem;
+
+  background-color: var(--color-background);
+  color: var(--color-text);
+
+  font-family: inherit;
+  font-size: 0.875rem;
+  font-weight: var(--font-weight-semibold);
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Hover */
+
+.course-category-selector button:hover {
+  background-color: var(--color-surface);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* Selected Category */
+
+.course-category-selector button[aria-pressed="true"] {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+/* Selected Category Hover */
+
+.course-category-selector button[aria-pressed="true"]:hover {
+  background-color: #102D4C;
+  border-color: #102D4C;
+}
+
+/* Keyboard Focus */
+
+.course-category-selector button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
 }

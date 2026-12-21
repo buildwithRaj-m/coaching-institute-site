@@ -2,6 +2,10 @@ function Footer() {
   return (
     <footer className="site-footer">
 
+      <div className="container footer-container">
+
+        <div className="footer-main">
+
       <div className="footer-brand">
 
         <a href="#home">
@@ -47,10 +51,14 @@ function Footer() {
 
       </nav>
 
+      </div>
+
       <p className="footer-copyright">
          © {new Date().getFullYear()} Bright Future Coaching.
          All rights reserved.
       </p>
+
+      </div>
 
     </footer>
   )

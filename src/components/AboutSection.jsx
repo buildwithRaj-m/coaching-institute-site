@@ -2,7 +2,7 @@ function AboutSection() {
   return (
     <section 
     id="about"
-    className="page-section"
+    className="page-section about-section"
     aria-labelledby="about-heading"
     >
 

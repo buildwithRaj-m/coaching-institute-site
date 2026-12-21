@@ -25,8 +25,11 @@ function TestimonialsSection() {
   return (
     <section
       id="testimonials"
+      className="page-section testimonials-section"
       aria-labelledby="testimonials-heading"
     >
+
+      <div className="container">
 
       <h2 id="testimonials-heading">
         What Our Students Say
@@ -45,6 +48,8 @@ function TestimonialsSection() {
             testimonial={testimonial}
           />
         ))}
+
+      </div>
 
       </div>
 

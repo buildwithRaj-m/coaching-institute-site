@@ -25,8 +25,11 @@ function WhyChooseUsSection() {
   return (
     <section
       id="why-choose-us"
+      className="page-section why-choose-us-section"
       aria-labelledby="why-choose-us-heading"
     >
+
+      <div className="container">
 
       <h2 id="why-choose-us-heading">
         Why Choose Bright Future Coaching?
@@ -48,6 +51,8 @@ function WhyChooseUsSection() {
           </article>
         ))}
         
+      </div>
+
       </div>
 
     </section>
