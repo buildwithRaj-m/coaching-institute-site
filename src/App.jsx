@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import translations from './data/translations.js';
 import './App.css'
 import HeroSection from './components/HeroSection';
@@ -15,6 +15,30 @@ function App() {
   const [language, setLanguage] = useState("en");
 
   const content = translations[language];
+
+  useEffect(() => {
+    //Update the document language
+    document.documentElement.lang = language;
+
+    // Update browser tab title
+    document.title = content.site.title;
+
+    // Update search engine description
+    const descriptionMeta = document.querySelector(
+      'meta[name="description"]'
+    );
+
+    if (descriptionMeta) {
+      descriptionMeta.setAttribute(
+        "content",
+        content.site.description
+      );
+    }
+  }, [
+    language,
+    content.site.title,
+    content.site.description
+  ]);
 
   return (
     <>

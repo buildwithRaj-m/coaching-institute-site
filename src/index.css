@@ -72,7 +72,6 @@ html {
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
 
-
   /* Color Palette */
 
   --color-primary: #173B63;
@@ -85,6 +84,21 @@ html {
   --color-surface: #F5F7FA;
   --color-border: #DCE3EA;
 }
+
+/* =================================
+   HINDI / DEVANAGARI TYPOGRAPHY
+================================= */
+
+html[lang="hi"] body {
+  font-family: 
+  "NIrmala UI",
+  "Mangal",
+  "Kohinoor Devanagari",
+  system-ui,
+  sans-serif;
+  ;
+}
+
 
 /* =================================
    RESPONSIVE BREAKPOINTS

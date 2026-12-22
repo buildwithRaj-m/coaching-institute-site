@@ -1,5 +1,10 @@
 const translations = {
   en: {
+    site: {
+      title: "Bright Future Coaching | Competitive Exam Preparation",
+      description:
+       "Explore Bright Future Coaching and its preparation programs for competitive examinations."
+    },
     // NAVBAR
     navbar: {
       menuOpenLabel: "Open navigation menu",
@@ -212,6 +217,11 @@ const translations = {
   },
 
   hi: {
+    site: {
+      title: "Bright Future Coaching | प्रतियोगी परीक्षा की तैयारी",
+      description: 
+       "JEE, NEET और अन्य प्रतियोगी परीक्षाओं की तैयारी के लिए सुव्यवस्थित मार्गदर्शन और शैक्षणिक सहायता।"
+    },
     // NAVBAR
     navbar: {
       menuOpenLabel: "नेविगेशन मेन्यू खोलें",
