@@ -1,6 +1,10 @@
 import { useState } from "react";
 
-function Navbar() {
+function Navbar({
+  language,
+  onLanguageChange,
+  content
+}) {
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
@@ -20,7 +24,11 @@ function Navbar() {
       <button
       className="site-header__menu-toggle"
       type="button"
-      aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
+      aria-label={
+        isMenuOpen 
+        ? content.menuCloseLabel
+        : content.menuOpenLabel
+      }
       aria-expanded={isMenuOpen}
       aria-controls="site-navigation-panel"
       onClick={() => setIsMenuOpen((currentState) => !currentState)}
@@ -46,23 +54,23 @@ function Navbar() {
         >
 
           {/*Main Navigation */}
-      <nav aria-label="Main navigation">
+      <nav aria-label={content.mainNavigationLabel}>
         <ul className="site-header__nav-list">
 
           <li>
-            <a href="#home" onClick={closeMenu}>Home</a>
+            <a href="#home" onClick={closeMenu}>{content.home}</a>
           </li>
 
           <li>
-            <a href="#courses" onClick={closeMenu}>Courses</a>
+            <a href="#courses" onClick={closeMenu}>{content.courses}</a>
           </li>
 
           <li>
-            <a href="#about" onClick={closeMenu}>About</a>
+            <a href="#about" onClick={closeMenu}>{content.about}</a>
           </li>
 
           <li>
-            <a href="#contact" onClick={closeMenu}>Contact</a>
+            <a href="#contact" onClick={closeMenu}>{content.contact}</a>
           </li>
 
         </ul>
@@ -73,16 +81,17 @@ function Navbar() {
 
         <div>
           <label htmlFor="site-language">
-            Language
+            {content.languageLabel}
           </label>
 
           <select
           id="site-language"
           name="language"
-          defaultValue="en"
+          value={language}
+          onChange={(event) => onLanguageChange(event.target.value)}
           >
             <option value="en">English</option>
-            <option value="hi">Hindi</option>
+            <option value="hi">हिन्दी</option>
           </select>
         </div>
 
@@ -91,7 +100,7 @@ function Navbar() {
         href="#contact"
         onClick={closeMenu}
         >
-          Enquire Now
+          {content.enquireNow}
         </a>
 
         </div>

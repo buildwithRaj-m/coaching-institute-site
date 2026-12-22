@@ -1,29 +1,35 @@
-function CourseCard({ course }) {
+function CourseCard({ 
+  course,
+  translatedCourse,
+  labels,
+  categoryLabels
+
+}) {
   return (
     <article className="course-card">
 
       <p className="course-card__category">
-        {course.category}
+        {categoryLabels[course.category]}
       </p>
 
       <h3>
-        {course.title}
+        {translatedCourse.title}
       </h3>
 
       <p>
-        {course.description}
+        {translatedCourse.description}
       </p>
 
       <p>
-        Target: {course.target}
+        {labels.target}: {translatedCourse.target}
       </p>
 
       <p>
-        Duration: {course.duration}
+        {labels.duration}: {translatedCourse.duration}
       </p>
 
       <a href="#contact">
-        Enquire About This Course
+        {labels.enquire}
       </a>
 
     </article>

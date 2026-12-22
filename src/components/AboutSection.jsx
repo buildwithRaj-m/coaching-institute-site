@@ -1,4 +1,4 @@
-function AboutSection() {
+function AboutSection({ content }) {
   return (
     <section 
     id="about"
@@ -9,28 +9,23 @@ function AboutSection() {
       <div className="container">
 
       <h2 id="about-heading">
-        About Bright Future Coaching
+        {content.heading}
       </h2>
 
-      <p>
-        Bright Future Coaching is focused on helping students
-        prepare for competitive examinations through
-        structured learning and consistent guidance.
-      </p>
+      {content.paragraphs.map((paragraph, index) => (
+        <p key={index}>
+          {paragraph}
+        </p>
+      ))}
 
-      <p>
-        We aim to build strong academic foundations,
-        improve conceptual understanding and help students
-        approach their examination goals with confidence.
-      </p>
-
-      <h3>Our Approach</h3>
+      <h3>{content.approachHeading}</h3>
 
       <ul>
-        <li>Clear explanations and concept-based learning.</li>
-        <li>Structured preparation plans.</li>
-        <li>Regular practice and assessment.</li>
-        <li>Guidance and doubt-support opportunities.</li>
+        {content.approachPoints.map((point, index) => (
+          <li key={index}>
+            {point}
+          </li>
+        ))}
       </ul>
 
       </div>

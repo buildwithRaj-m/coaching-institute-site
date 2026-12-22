@@ -1,4 +1,4 @@
-function HeroSection() {
+function HeroSection({ content }) {
   return (
     <section 
     id="home" 
@@ -9,17 +9,15 @@ function HeroSection() {
       <div className="hero-content container">
 
         <h1 id="hero-heading">
-          Prepare Today. Lead Tomorrow.
+          {content.heading}
         </h1>
 
         <p>
-          Expert guidance and structured preparation
-          for competitive examinations.
+          {content.intro}
         </p>
 
         <p>
-          Build your foundation, strengthen your concepts
-          and prepare confidently for your future.
+          {content.description}
         </p>
 
         <div className="hero-actions">
@@ -27,13 +25,13 @@ function HeroSection() {
           <a 
           className="button button--primary"
           href="#courses">
-            Explore JEE Courses
+            {content.exploreCourses}
           </a>
 
           <a 
           className="button button--secondary"
           href="#contact">
-            Talk to a Counsellor
+            {content.talkToCounsellor}
           </a>
 
         </div>

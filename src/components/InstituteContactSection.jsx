@@ -2,72 +2,85 @@ const institutePhoneNumber = "";
 const instituteWhatsAppNumber = "";
 const instituteEmailAddress = "";
 
-function InstituteContactSection() {
+function InstituteContactSection({ content }) {
   return (
-    <section 
-    id="contact"
-    className="page-section contact-section"
-    aria-labelledby="contact-heading"
+    <section
+      id="contact"
+      className="page-section contact-section"
+      aria-labelledby="contact-heading"
     >
 
       <div className="container">
 
-      <h2 id="contact-heading">
-        Get in Touch With Us
-      </h2>
+        <h2 id="contact-heading">
+          {content.heading}
+        </h2>
 
-      <p>
-        Have questions about our courses or preparation programs?
-        Contact our team for guidance and information.
-      </p>
+        <p>
+          {content.intro}
+        </p>
 
-      <div className="contact-details">
+        <div className="contact-details">
 
-        <article>
-          <h3>Call Us</h3>
-          <p>
-            {institutePhoneNumber ? (
-              <a href={`tel:${institutePhoneNumber}`}>
-                {institutePhoneNumber}
-              </a>
-            ) : (
-              "[Institute phone number -- add real client details]"
-            )}
-          </p>
-          <p>For admission-related enquiries.</p>
-        </article>
+          <article>
 
-        <article>
-          <h3>WhatsApp</h3>
-          <p>
-            {instituteWhatsAppNumber ? (
-              <a
-              href={`https://wa.me/${instituteWhatsAppNumber}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              >
-                {instituteWhatsAppNumber}
-              </a>
-            ) : (
-              "[Institute WhatsApp number - add real client details]"
-            )}
-          </p>
-          <p>For basic course information.</p>
-        </article>
+            <h3>{content.callTitle}</h3>
 
-        <article>
-          <h3>Email Us</h3>
-          <p>{instituteEmailAddress ? (
-            <a href={`mailto:${instituteEmailAddress}`}>
-              {instituteEmailAddress}
-            </a>
-          ) : (
-            "[Institute email address - add real client details]"
-          )}</p>
-          <p>For general questions and enquiries.</p>
-        </article>
+            <p>
+              {institutePhoneNumber ? (
+                <a href={`tel:${institutePhoneNumber}`}>
+                  {institutePhoneNumber}
+                </a>
+              ) : (
+                content.phonePlaceholder
+              )}
+            </p>
 
-      </div>
+            <p>{content.phoneDescription}</p>
+
+          </article>
+
+          <article>
+
+            <h3>{content.whatsappTitle}</h3>
+
+            <p>
+              {instituteWhatsAppNumber ? (
+                <a
+                  href={`https://wa.me/${instituteWhatsAppNumber}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {instituteWhatsAppNumber}
+                </a>
+              ) : (
+                content.whatsappPlaceholder
+              )}
+            </p>
+
+            <p>{content.whatsappDescription}</p>
+
+          </article>
+
+          <article>
+
+            <h3>{content.emailTitle}</h3>
+
+            <p>
+              {instituteEmailAddress ? (
+                <a href={`mailto:${instituteEmailAddress}`}>
+                  {instituteEmailAddress}
+                </a>
+              ) : (
+                content.emailPlaceholder
+              )}
+            </p>
+
+            <p>{content.emailDescription}</p>
+
+          </article>
+
+        </div>
 
       </div>
 

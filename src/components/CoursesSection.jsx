@@ -3,14 +3,8 @@ import courses from "../data/courses.js"
 import CategorySelector from "./CategorySelector";
 import CourseCard from './CourseCard.jsx'
 
-function CoursesSection() {
-  const categories = [
-    "All Courses",
-    "JEE",
-    "NEET",
-    "UPSC",
-    "SSC/Banking"
-  ];
+function CoursesSection({ content }) {
+  const categories = Object.keys(content.categories);
 
   const [selectedCategory, setSelectedCategory] = useState("All Courses");
 
@@ -28,17 +22,19 @@ function CoursesSection() {
       <div className="container">
 
       <h2 id="courses-heading">
-        Explore Our Courses
+        {content.heading}
       </h2>
 
       <p>
-        Find the right preparation program for your goals.
+        {content.intro}
       </p>
 
       <CategorySelector
       categories={categories}
       selectedCategory={selectedCategory}
       onCategoryChange={setSelectedCategory}
+      categoryLabels={content.categories}
+      filterLabel={content.filterLabel}
       />
 
       <div className="course-list">
@@ -47,6 +43,9 @@ function CoursesSection() {
           <CourseCard
           key={course.id}
           course={course}
+          translatedCourse={content.items[course.id]}
+          labels={content.cardLabels}
+          categoryLabels={content.categories}
           />
         ))}
 

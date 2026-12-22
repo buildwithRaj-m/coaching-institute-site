@@ -1,13 +1,15 @@
 function CategorySelector({
   categories,
   selectedCategory,
-  onCategoryChange
+  onCategoryChange,
+  categoryLabels,
+  filterLabel
 }) {
   return (
     <div
     className="course-category-selector"
     role="group"
-    aria-label="Filter courses by category"
+    aria-label={filterLabel}
     >
 
       {categories.map((category) => (
@@ -17,7 +19,7 @@ function CategorySelector({
         aria-pressed={selectedCategory === category }
         onClick={() => onCategoryChange(category)}
         >
-          {category}
+          {categoryLabels[category]}
         </button>
       ))}
 
