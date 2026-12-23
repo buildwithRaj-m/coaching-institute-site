@@ -16,7 +16,11 @@ function Navbar({
     <header className="site-header">
 
       {/* Institute Logo and Name */}
-      <a className="site-header__brand" href="#home">
+      <a 
+      className="site-header__brand" 
+      href="#home"
+      onClick={closeMenu}
+      >
         Bright Future Coaching
       </a>
 
