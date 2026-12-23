@@ -3,7 +3,7 @@ const translations = {
     site: {
       title: "Bright Future Coaching | Competitive Exam Preparation",
       description:
-       "Explore Bright Future Coaching and its preparation programs for competitive examinations."
+        "Explore preparation programs for JEE, NEET, UPSC, SSC and banking exams at Bright Future Coaching."
     },
     // NAVBAR
     navbar: {
@@ -15,7 +15,8 @@ const translations = {
       courses: "Courses",
       about: "About",
       contact: "Contact",
-      enquireNow: "Enquire Now"
+      enquireNow: "Enquire Now",
+      skipToContent: "Skip to main content"
     },
 
     // HERO
@@ -232,7 +233,8 @@ const translations = {
       courses: "कोर्स",
       about: "हमारे बारे में",
       contact: "संपर्क",
-      enquireNow: "अभी पूछताछ करें"
+      enquireNow: "अभी पूछताछ करें",
+      skipToContent: "मुख्य सामग्री पर जाएँ",
     },
 
     // HERO

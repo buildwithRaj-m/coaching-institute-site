@@ -42,13 +42,24 @@ function App() {
 
   return (
     <>
+
+    <a
+    className='skip-link'
+    href='#main-content'
+    >
+      {content.navbar.skipToContent}
+    </a>
+
     <Navbar 
     language={language}
     onLanguageChange={setLanguage}
     content={content.navbar}
     />
 
-    <main>
+    <main
+    id='main-content'
+    tabIndex={-1}
+    >
       <HeroSection content={content.hero} />
       <CoursesSection content={content.courses}/>
       <TestimonialsSection content={content.testimonials}/>
