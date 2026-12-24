@@ -1,16 +1,32 @@
-# React + Vite
+# Bright Future Coaching
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, bilingual coaching institute website built with React, Vite, JavaScript and plain CSS.
 
-Currently, two official plugins are available:
+## Live Website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[View the Live Website](https://bright-future-coaching-omega.vercel.app)
 
-## React Compiler
+## Screenshots
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Homepage](screenshots/01-homepage.png)
 
-## Expanding the ESLint configuration
+![Courses Section](screenshots/02-courses.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+![Mobile Homepage](screenshots/06-mobile-homepage.png)
+
+## Project Details
+
+- Responsive desktop, tablet and mobile layouts.
+- Interactive course category filters.
+- English and Hindi language support.
+- Mobile navigation menu.
+- Conditional contact links.
+- SEO and accessibility improvements.
+
+## Detailed Case Study
+
+[Read the Full Project Case Study](case-study.md)
+
+## Note
+
+This is a frontend demonstration project. The institute details, testimonials and contact information are illustrative, not real business information.
