@@ -1,6 +1,6 @@
-const institutePhoneNumber = "";
-const instituteWhatsAppNumber = "";
-const instituteEmailAddress = "";
+const institutePhoneNumber = "+91 XXXXX XXXXX";
+const instituteWhatsAppNumber = "Demo contact only";
+const instituteEmailAddress = "hello@brightfuture.example";
 
 function InstituteContactSection({ content }) {
   return (
