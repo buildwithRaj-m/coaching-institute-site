@@ -186,17 +186,17 @@ const translations = {
 
       callTitle: "Call Us",
       phonePlaceholder:
-        "[Institute phone number — add real client details]",
+        "Contact number withheld for demo",
       phoneDescription: "For admission-related enquiries.",
 
       whatsappTitle: "WhatsApp",
       whatsappPlaceholder:
-        "[Institute WhatsApp number — add real client details]",
+        "WhatsApp number withheld for demo",
       whatsappDescription: "For basic course information.",
 
       emailTitle: "Email Us",
       emailPlaceholder:
-        "[Institute email address — add real client details]",
+        "hello@brightfuture.example (Demo only — not monitored)",
       emailDescription: "For general questions and enquiries."
     },
 
@@ -404,17 +404,17 @@ const translations = {
 
       callTitle: "कॉल करें",
       phonePlaceholder:
-        "[संस्थान का फ़ोन नंबर — वास्तविक विवरण जोड़ें]",
+        "डेमो हेतु संपर्क नंबर नहीं दिखाया गया है",
       phoneDescription: "प्रवेश संबंधी पूछताछ के लिए।",
 
       whatsappTitle: "व्हाट्सऐप",
       whatsappPlaceholder:
-        "[संस्थान का व्हाट्सऐप नंबर — वास्तविक विवरण जोड़ें]",
+        "डेमो हेतु व्हाट्सएप नंबर नहीं दिखाया गया है",
       whatsappDescription: "कोर्स की सामान्य जानकारी के लिए।",
 
       emailTitle: "ईमेल करें",
       emailPlaceholder:
-        "[संस्थान का ईमेल पता — वास्तविक विवरण जोड़ें]",
+         "hello@brightfuture.example (केवल डेमो — ईमेल की निगरानी नहीं होती)",
       emailDescription: "सामान्य सवालों और पूछताछ के लिए।"
     },
 
